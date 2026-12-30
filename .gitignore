@@ -1,0 +1,9 @@
+.env
+pycache/
+*.pyc
+.venv/
+.vscode/
+Main.py_backup/
+IRON_BOLT.zip
+memory.zip
+memory/memory.zip
